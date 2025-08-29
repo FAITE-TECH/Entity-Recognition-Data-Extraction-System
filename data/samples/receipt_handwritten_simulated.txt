@@ -1,0 +1,19 @@
+S4les Receipt
+-----------
+Fr0m: Bella C0ff3e & Brunch
+Addr3ss: 88 Main St, Newp0rt, RI 02840
+D4te: 2025-03-22
+T1me: 10:15 AM
+
+ltems Purch4sed:
+- Latte x2         $9.00
+- Avocad0 T0ast    $14.50
+- Sm00thie         $6.50
+          Subt0tal: $30.00
+          T4x:      $2.40
+          T0tal:    $32.40
+
+P4id by: Credit C4rd (L4st 4: 4455)
+Th4nk y0u f0r y0ur visit!
+
+N0t f0r r3imbursement.

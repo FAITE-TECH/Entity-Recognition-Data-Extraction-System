@@ -1,0 +1,8 @@
+Invoice from: TechNova Solutions Inc.
+Address: 123 Innovation Drive, San Francisco, CA 94107
+Date: 05/04/2025
+Due Date: Net 30 days
+Total Amount: $2,499.99
+Email: billing@technova.com
+Payment terms: Wire transfer within 30 days.
+Services: Cloud Hosting (12 months), API Support Package

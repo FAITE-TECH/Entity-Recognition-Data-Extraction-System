@@ -1,0 +1,13 @@
+Invoice From: AlphaTech Solutions Ltd.
+Address: 456 Innovation Park, Austin, TX 78701
+Invoice To: CloudScale Inc.
+Billing Address: 789 Main Street, Suite 100, San Jose, CA 95110
+Invoice Number: INV-2024-00123
+Date: 15/04/2025
+Due Date: Net 15 days
+Total Amount Due: $3,850.00
+Email: accounts@alphatech.com
+Payment Terms: Bank transfer within 15 days. Late fee: 1.5% per month.
+Services Provided:
+- Cloud Infrastructure Setup: $2,200.00
+- DevOps Automation: $1,650.00

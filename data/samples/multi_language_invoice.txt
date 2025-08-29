@@ -1,0 +1,19 @@
+INVOICE / FACTURA
+From: EuroSupply GmbH
+Address: Bahnhofstrasse 12, 8001 Zurich, Switzerland
+Email: billing@eurosupply.ch
+Date: 10.04.2025
+
+Customer: GlobalTrade SA
+Dirección: Av. Reforma 500, Ciudad de México, 06500
+
+Descripción / Description:
+- Industrial Sensors (x10)     EUR 1,200.00
+- Shipping & Handling          EUR 180.00
+                               ----------
+TOTAL INVOICE:                EUR 1,380.00
+
+Términos de pago: 50% upfront, balance within 20 días.
+Payment Terms: 50% advance, remaining within 20 days.
+
+Gracias / Thank you!

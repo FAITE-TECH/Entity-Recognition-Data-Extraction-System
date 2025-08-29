@@ -1,0 +1,19 @@
+lnvoice fr0m: 0megaS0ft S0luti0ns lnc.
+Addre5s: 123 T3ch C0rri40r, Seat7le, WA 98101
+D4te: 04-05-2025
+lnv0ice ID: 0MG-SF-7743
+B1ll T0: NextGen L4bs, 404 Rese4rch Dr, Palo Al1o, C4 94304
+
+l1ems:
+ID    Descr1pti0n               Qu4ntity   Unit Price   T0tal
+SF-1  SaaS Lic3nse (12 users)      1        $1,200       $1,200
+SF-2  C0nsulting H0urs            10        $180         $1,800
+      (System Integrati0n)
+
+Subtota1: $3,000.00
+T4x (8.5%): $255.00
+Grand Tota1: $3,255.00
+
+P4yment Terms: Due in 30 d4ys fr0m inv0ice d4te.
+Ple4se m4ke p4yment vi4 wire tr4nsfer.
+B4nk: F1rst Nati0nal, ABA: 123456789

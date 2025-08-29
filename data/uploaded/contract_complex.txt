@@ -1,0 +1,23 @@
+SERVICE AGREEMENT
+
+This Agreement is made on March 3, 2025, between:
+
+Client: MedixHealth Systems, 100 Medical Plaza, Boston, MA 02115
+Provider: DataSecure LLC, 55 Cyber Way, Denver, CO 80202
+
+Term: 24 months from effective date.
+Payment Terms: Invoiced monthly in arrears. Net 30 payment terms apply.
+Service Fee: USD 7,200 per quarter (paid every 3 months).
+Support: 24/7 SLA with 1-hour response time for critical issues.
+
+Products & Deliverables:
+- HIPAA-Compliant Data Hosting
+- Real-time Backup System (3TB)
+- Monthly Security Audits
+
+Termination: Either party may terminate with 60 days written notice.
+Governing Law: State of New York.
+
+Contact:
+John Peterson (Client Rep) – john.p@medixhealth.com
+Linda Wu (Provider Rep) – linda.wu@datasecure.io
